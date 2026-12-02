@@ -37,6 +37,7 @@ Aquí tienes, capítulo a capítulo, las frases exactas para pedírselo a Claude
 | 17 | [Las normas para que Claude no te reviente el servidor](curso-de-claude/17-normas-para-no-reventar-el-servidor/) | — |
 | 18 | [Tu primer bot de Telegram que te avisa](curso-de-claude/18-tu-primer-bot-de-telegram/) | ✅ Python |
 | 19 | [Comandos y que tu bot te conteste solo a ti](curso-de-claude/19-comandos-y-solo-a-ti/) | ✅ Python |
+| 20 | [Botones, fotos y archivos en tu bot de Telegram](curso-de-claude/20-botones-fotos-y-archivos/) | ✅ Python |
 
 ### Claude en tu día a día
 
