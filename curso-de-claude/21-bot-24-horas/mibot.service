@@ -1,0 +1,26 @@
+# Ficha de systemd para que el bot funcione 24 horas (Linux).
+# Cambia /ruta/a/tu/carpeta por la carpeta donde está bot.py y TU_USUARIO por tu usuario.
+# Se instala con:  sudo cp mibot.service /etc/systemd/system/
+#                  sudo systemctl daemon-reload
+#                  sudo systemctl enable --now mibot
+
+[Unit]
+Description=Mi bot de Telegram
+# Espera a tener red antes de arrancar
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=TU_USUARIO
+WorkingDirectory=/ruta/a/tu/carpeta
+# El python del entorno virtual de la carpeta; -u para que el registro salga al momento
+ExecStart=/ruta/a/tu/carpeta/.venv/bin/python -u bot.py
+# Si se cae, vuelve a arrancar a los 5 segundos
+Restart=always
+RestartSec=5
+# Su tope de memoria: si se vuelve loco, cae él y no el ordenador entero
+MemoryMax=300M
+
+[Install]
+# Arranca solo al encender
+WantedBy=multi-user.target

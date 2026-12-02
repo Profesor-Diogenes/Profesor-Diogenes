@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Ficha de launchd para que el bot funcione 24 horas (Mac).
+     Cambia /ruta/a/tu/carpeta por la carpeta donde está bot.py (las cuatro veces). -->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.ejemplo.mibot</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/ruta/a/tu/carpeta/.venv/bin/python</string>
+        <string>-u</string>
+        <string>bot.py</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>/ruta/a/tu/carpeta</string>
+    <!-- Arranca al iniciar sesión -->
+    <key>RunAtLoad</key>
+    <true/>
+    <!-- Si se cae, vuelve a arrancar -->
+    <key>KeepAlive</key>
+    <true/>
+    <!-- No lo relances más de una vez cada 10 segundos -->
+    <key>ThrottleInterval</key>
+    <integer>10</integer>
+    <!-- El registro, para saber si está vivo -->
+    <key>StandardOutPath</key>
+    <string>/ruta/a/tu/carpeta/bot.log</string>
+    <key>StandardErrorPath</key>
+    <string>/ruta/a/tu/carpeta/bot.log</string>
+</dict>
+</plist>
