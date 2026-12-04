@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi mini app</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <style>body{font-family:sans-serif;margin:1.5em} li{margin:.4em 0}</style>
+</head>
+<body>
+  <h1>Mi mini app privada</h1>
+  <div id="estado">Cargando…</div>
+  <ul id="panel"></ul>
+  <script>
+    // La página no decide nada: manda a tu servidor los datos firmados por Telegram
+    // y es el servidor el que comprueba la firma, la fecha y la lista.
+    Telegram.WebApp.ready();
+    fetch("/api/datos", {headers: {"X-Init-Data": Telegram.WebApp.initData}})
+      .then(r => r.ok ? r.json() : Promise.reject(r.status))
+      .then(j => {
+        document.getElementById("estado").textContent = "Hola, " + j.hola;
+        for (const linea of j.panel) {
+          const li = document.createElement("li"); li.textContent = linea;
+          document.getElementById("panel").appendChild(li);
+        }
+      })
+      .catch(e => document.getElementById("estado").textContent = "Sin acceso (" + e + ")");
+  </script>
+</body>
+</html>
