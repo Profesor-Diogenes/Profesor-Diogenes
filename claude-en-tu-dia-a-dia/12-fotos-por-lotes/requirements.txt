@@ -1,0 +1,4 @@
+google-genai>=1.43
+pillow>=10.0
+python-dotenv>=1.0
+requests>=2.28
