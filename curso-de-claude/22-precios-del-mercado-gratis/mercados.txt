@@ -1,0 +1,8 @@
+# Qué mercados lee el vigía. Una línea por mercado:  nombre ; fuente ; símbolo
+# Fuentes que entiende: binance (criptomonedas) y yahoo (bolsa, materias primas...).
+# Son EJEMPLOS, no recomendaciones. Borra o añade las líneas que quieras.
+# Si usas otra fuente de datos, pídele a Claude que lo adapte.
+Bitcoin ; binance ; BTCUSDT
+Solana  ; binance ; SOLUSDT
+Nasdaq  ; yahoo   ; ^IXIC
+Oro     ; yahoo   ; GC=F
