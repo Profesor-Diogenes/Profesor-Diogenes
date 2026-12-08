@@ -1,0 +1,5 @@
+requests>=2.28
+pandas>=1.5
+mplfinance>=0.12.10b0
+six>=1.16  # mplfinance la usa pero no siempre la instala sola
+python-dotenv>=1.0

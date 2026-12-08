@@ -40,6 +40,7 @@ Aquí tienes, capítulo a capítulo, las frases exactas para pedírselo a Claude
 | 20 | [Botones, fotos y archivos en tu bot de Telegram](curso-de-claude/20-botones-fotos-y-archivos/) | ✅ Python |
 | 21 | [Que tu bot funcione 24 horas y se levante solo](curso-de-claude/21-bot-24-horas/) | ✅ Python + ficha de servicio |
 | 22 | [Lee precios del mercado gratis](curso-de-claude/22-precios-del-mercado-gratis/) | ✅ Python |
+| 23 | [Que tu bot te mande el gráfico con tus líneas](curso-de-claude/23-grafico-con-tus-lineas/) | ✅ Python |
 
 ### Claude en tu día a día
 
