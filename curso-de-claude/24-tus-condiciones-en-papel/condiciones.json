@@ -1,0 +1,17 @@
+{
+  "mercados": [
+    {"nombre": "Bitcoin", "fuente": "binance", "simbolo": "BTCUSDT"},
+    {"nombre": "Oro", "fuente": "yahoo", "simbolo": "GC=F"}
+  ],
+  "nivel": "papel",
+  "hueco_minimo_pct": 0.1,
+  "velas_para_volver": 12,
+  "beneficio_pct": 0.6,
+  "corte_pct": 0.3,
+  "max_horas": 6,
+  "comision_pct": 0.1,
+  "cuenta_usd": 25000,
+  "importe_por_operacion_usd": 25000,
+  "salidas_sombra_pct": [0.4, 1.0],
+  "dias_repaso": 30
+}

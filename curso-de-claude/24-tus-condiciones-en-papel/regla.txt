@@ -1,0 +1,31 @@
+MI REGLA (ejemplo, en castellano). Esto es lo que le explicas a Claude.
+Los números de verdad están en condiciones.json: si cambias uno, cámbialo allí.
+
+Velas de 5 minutos.
+
+1. EL HUECO. Miro tres velas seguidas. Si el mínimo de la tercera queda por
+   encima del máximo de la primera, el precio ha dejado un hueco a favor de
+   subir (entre esos dos precios). Si el máximo de la tercera queda por debajo
+   del mínimo de la primera, es un hueco a favor de bajar.
+   Solo cuenta si mide al menos un 0,1 % del precio.
+
+2. VUELVE AL HUECO. Si en las 12 velas siguientes (una hora) el precio vuelve
+   a tocar el hueco por primera vez, se cumple la condición:
+   - hueco a favor de subir: entro comprando EN PAPEL en el borde de arriba;
+   - hueco a favor de bajar: entro vendiendo EN PAPEL en el borde de abajo.
+   Cada hueco se usa una sola vez. Con una operación abierta no abro otra.
+
+3. LA SALIDA. Recojo beneficio a +0,6 % y corto la pérdida a -0,3 %.
+   Si en la misma vela toca las dos, apunto el corte (lo prudente).
+   Si a las 6 horas no ha tocado ninguna, salgo al precio de ese momento.
+
+4. DOS NIVELES. "avisar": solo me manda el gráfico y decido yo.
+   "papel": entra solo en el cuaderno, sin dinero real.
+
+5. LA CUENTA. Ficticia, 25.000 $ por mercado; cada operación usa 25.000 $.
+   Comisión: 0,1 % al entrar y 0,1 % al salir (pon la de tu plataforma).
+
+6. EN SOMBRA. Apunto en silencio qué habría pasado saliendo a +0,4 % y a
+   +1,0 % (mismo corte), sin operarlas, para comparar con semanas de datos.
+
+No cambio la regla porque pierda una operación. Se juzga con semanas.
