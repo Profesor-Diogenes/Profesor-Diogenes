@@ -42,6 +42,7 @@ Aquí tienes, capítulo a capítulo, las frases exactas para pedírselo a Claude
 | 22 | [Lee precios del mercado gratis](curso-de-claude/22-precios-del-mercado-gratis/) | ✅ Python |
 | 23 | [Que tu bot te mande el gráfico con tus líneas](curso-de-claude/23-grafico-con-tus-lineas/) | ✅ Python |
 | 24 | [Tus condiciones: que avise o que entre en papel](curso-de-claude/24-tus-condiciones-en-papel/) | ✅ Python |
+| 25 | [Pregúntale a Claude qué ha hecho Bitcoin en la última hora](curso-de-claude/25-la-ultima-hora-de-bitcoin/) | ✅ Python |
 
 ### Claude en tu día a día
 
