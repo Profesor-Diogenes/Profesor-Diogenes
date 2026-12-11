@@ -61,6 +61,7 @@ Aquí tienes, capítulo a capítulo, las frases exactas para pedírselo a Claude
 | 10 | [Una mini app de Telegram en la que solo entra quien tú digas](claude-en-tu-dia-a-dia/10-mini-app-de-telegram/) | ✅ Python |
 | 11 | [Un estudio de fotos que dibuja siempre con el mismo estilo](claude-en-tu-dia-a-dia/11-estudio-de-fotos-mismo-estilo/) | ✅ Python |
 | 12 | [Fotos por lotes a mitad de precio y aprobadas desde el móvil](claude-en-tu-dia-a-dia/12-fotos-por-lotes/) | ✅ Python |
+| 13 | [Las APIs de fotos y voces que usamos, y cómo pedírselas a Claude](claude-en-tu-dia-a-dia/13-apis-de-fotos-y-voces/) | ✅ Python |
 
 Se irán añadiendo capítulos.
 

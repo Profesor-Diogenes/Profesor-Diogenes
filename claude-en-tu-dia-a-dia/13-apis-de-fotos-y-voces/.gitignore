@@ -1,0 +1,3 @@
+# Tus claves (una por servicio) y el audio que generes: nunca al repositorio
+claves/*.env
+audio/

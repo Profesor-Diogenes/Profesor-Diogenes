@@ -1,0 +1,7 @@
+{
+  "voice_id": "ID_DE_TU_VOZ",
+  "model_id": "eleven_multilingual_v2",
+  "stability": 0.5,
+  "similarity_boost": 0.75,
+  "seed": 1234
+}
