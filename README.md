@@ -62,6 +62,7 @@ Aquí tienes, capítulo a capítulo, las frases exactas para pedírselo a Claude
 | 11 | [Un estudio de fotos que dibuja siempre con el mismo estilo](claude-en-tu-dia-a-dia/11-estudio-de-fotos-mismo-estilo/) | ✅ Python |
 | 12 | [Fotos por lotes a mitad de precio y aprobadas desde el móvil](claude-en-tu-dia-a-dia/12-fotos-por-lotes/) | ✅ Python |
 | 13 | [Las APIs de fotos y voces que usamos, y cómo pedírselas a Claude](claude-en-tu-dia-a-dia/13-apis-de-fotos-y-voces/) | ✅ Python |
+| 14 | [Resúmenes de libros sin que se invente nada](claude-en-tu-dia-a-dia/14-resumenes-de-libros-sin-inventar/) | ✅ Python |
 
 Se irán añadiendo capítulos.
 

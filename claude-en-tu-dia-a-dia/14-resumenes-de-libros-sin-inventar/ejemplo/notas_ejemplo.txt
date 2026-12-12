@@ -1,0 +1,3 @@
+NOTAS DE EJEMPLO (así tienen que ser las notas que toma Claude de cada parte: idea o ejemplo + su línea)
+parte_1 · línea 1082: el hidalgo frisa los cincuenta años
+parte_1 · línea 2560: ve treinta o cuarenta molinos de viento; él cree que son gigantes
