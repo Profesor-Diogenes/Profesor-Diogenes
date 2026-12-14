@@ -1,0 +1,7 @@
+# Los grupos que quieres leer: uno por línea, quitando la almohadilla.
+# Vale el nombre público (@nombre), el enlace público (https://t.me/nombre)
+# o el enlace de invitación (https://t.me/+xxxx).
+# Empieza con pocos: meterte en cien grupos el primer día es la forma más rápida de que te bloqueen.
+#
+# @nombre_del_grupo
+# https://t.me/otro_grupo
