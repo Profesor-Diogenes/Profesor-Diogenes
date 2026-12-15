@@ -1,0 +1,6 @@
+{
+  "tamano_min": 50000,
+  "tamano_max": 2000000,
+  "dinero_detras_min": 40000,
+  "grupos_min": 4
+}
