@@ -45,6 +45,7 @@ Aquí tienes, capítulo a capítulo, las frases exactas para pedírselo a Claude
 | 25 | [Pregúntale a Claude qué ha hecho Bitcoin en la última hora](curso-de-claude/25-la-ultima-hora-de-bitcoin/) | ✅ Python |
 | 26 | [La cuenta en papel y el resumen diario por Telegram](curso-de-claude/26-cuenta-en-papel-y-resumen-diario/) | ✅ Python |
 | 27 | [Leer grupos de Telegram con tu propia cuenta (Telethon)](curso-de-claude/27-leer-grupos-de-telegram-telethon/) | ✅ Python |
+| 28 | [Sacar contratos y enlaces de los mensajes de Telegram](curso-de-claude/28-sacar-contratos-y-enlaces/) | ✅ Python |
 
 ### Claude en tu día a día
 
