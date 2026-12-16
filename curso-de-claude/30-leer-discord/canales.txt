@@ -1,0 +1,7 @@
+# Los canales que quieres leer: un ID por línea. Lo que va detrás de # es un comentario.
+# Cómo sacar el ID de un canal: README, apartado "Lo que necesitas antes".
+# Los canales que no estén aquí, el bot ni los mira.
+#
+# Ejemplo (borra la # del principio y pon TUS números):
+# 123456789012345678   # anuncios
+# 234567890123456789   # avisos

@@ -47,6 +47,7 @@ Aquí tienes, capítulo a capítulo, las frases exactas para pedírselo a Claude
 | 27 | [Leer grupos de Telegram con tu propia cuenta (Telethon)](curso-de-claude/27-leer-grupos-de-telegram-telethon/) | ✅ Python |
 | 28 | [Sacar contratos y enlaces de los mensajes de Telegram](curso-de-claude/28-sacar-contratos-y-enlaces/) | ✅ Python |
 | 29 | [Filtrar y reenviar a Telegram solo lo que te interesa](curso-de-claude/29-filtrar-y-reenviar/) | ✅ Python |
+| 30 | [Leer Discord (y el aviso sobre sus normas)](curso-de-claude/30-leer-discord/) | ✅ Python (solo el bot oficial) |
 
 ### Claude en tu día a día
 
