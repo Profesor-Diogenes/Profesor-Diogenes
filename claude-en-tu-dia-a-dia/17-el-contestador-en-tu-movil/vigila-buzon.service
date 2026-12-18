@@ -1,0 +1,26 @@
+# Ficha de systemd para que el vigilante funcione 24 horas (Linux).
+# Cambia /ruta/a/tu/carpeta por la carpeta donde está vigila.py y TU_USUARIO por tu usuario.
+# Se instala con:  sudo cp vigila-buzon.service /etc/systemd/system/
+#                  sudo systemctl daemon-reload
+#                  sudo systemctl enable --now vigila-buzon
+
+[Unit]
+Description=Vigilante del buzón de voz
+# Espera a tener red antes de arrancar
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=TU_USUARIO
+WorkingDirectory=/ruta/a/tu/carpeta
+# El python del entorno virtual de la carpeta; -u para que el registro salga al momento
+ExecStart=/ruta/a/tu/carpeta/.venv/bin/python -u vigila.py
+# Si se cae, vuelve a arrancar al minuto
+Restart=always
+RestartSec=60
+# Su tope de memoria: si se vuelve loco, cae él y no el ordenador entero
+MemoryMax=200M
+
+[Install]
+# Arranca solo al encender
+WantedBy=multi-user.target

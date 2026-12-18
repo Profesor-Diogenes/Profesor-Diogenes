@@ -69,6 +69,7 @@ Aquí tienes, capítulo a capítulo, las frases exactas para pedírselo a Claude
 | 14 | [Resúmenes de libros sin que se invente nada](claude-en-tu-dia-a-dia/14-resumenes-de-libros-sin-inventar/) | ✅ Python |
 | 15 | [La cadena de programas que hace un vídeo de punta a punta](claude-en-tu-dia-a-dia/15-la-cadena-que-hace-este-video/) | ✅ Python |
 | 16 | [Tu correo resumido cada mañana y sin repetir lo de ayer](claude-en-tu-dia-a-dia/16-tu-correo-resumido-cada-manana/) | — (plantillas) |
+| 17 | [Los mensajes del contestador en tu móvil al momento](claude-en-tu-dia-a-dia/17-el-contestador-en-tu-movil/) | ✅ Python |
 
 Se irán añadiendo capítulos.
 
