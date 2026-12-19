@@ -1,0 +1,7 @@
+# Qué es cada PDF: una línea por manual, separada por punto y coma.
+# archivo (dentro de la carpeta pdf/) ; marca ; modelo ; manual
+# Sin espacios en marca, modelo y manual (usa _). El modelo, tal cual viene en la chapa.
+# Estos tres son los de EJEMPLO (los crea crear_ejemplo.py). Cambia la lista por la tuya.
+caldera_C200_averias.pdf  ; marca_ejemplo_A ; caldera_C200  ; guia_averias
+caldera_C2000_averias.pdf ; marca_ejemplo_A ; caldera_C2000 ; guia_averias
+lavadora_L7_manual.pdf    ; marca_ejemplo_B ; lavadora_L7   ; manual_uso

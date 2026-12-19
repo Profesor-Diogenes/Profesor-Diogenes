@@ -1,0 +1,9 @@
+# Paso 7 del vídeo: preguntas de las que YA sabes la respuesta y la página.
+# pregunta | la página que tiene que salir (marca/modelo/manual · página N), o NO_ESTA si no está en ningún manual
+# Estas son de los manuales de EJEMPLO. Pon las tuyas.
+caldera C200 código E05 | marca_ejemplo_A/caldera_C200/guia_averias · página 3
+caldera C2000 E05 | marca_ejemplo_A/caldera_C2000/guia_averias · página 1
+lavadora L7 E05 | marca_ejemplo_B/lavadora_L7/manual_uso · página 3
+caldera cada cuánto limpio el filtro | marca_ejemplo_A/caldera_C200/guia_averias · página 4
+cuánto dura el programa rápido de la lavadora | marca_ejemplo_B/lavadora_L7/manual_uso · página 2
+cómo cambio la correa del coche | NO_ESTA
