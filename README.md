@@ -49,6 +49,7 @@ Aquí tienes, capítulo a capítulo, las frases exactas para pedírselo a Claude
 | 29 | [Filtrar y reenviar a Telegram solo lo que te interesa](curso-de-claude/29-filtrar-y-reenviar/) | ✅ Python |
 | 30 | [Leer Discord (y el aviso sobre sus normas)](curso-de-claude/30-leer-discord/) | ✅ Python (solo el bot oficial) |
 | 31 | [Qué es un scraper y qué se puede leer de una web](curso-de-claude/31-que-es-un-scraper/) | — |
+| 32 | [Tu primer scraper (en una web de prácticas)](curso-de-claude/32-tu-primer-scraper/) | ✅ Python |
 
 ### Claude en tu día a día
 
