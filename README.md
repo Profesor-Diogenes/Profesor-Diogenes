@@ -51,6 +51,7 @@ Aquí tienes, capítulo a capítulo, las frases exactas para pedírselo a Claude
 | 31 | [Qué es un scraper y qué se puede leer de una web](curso-de-claude/31-que-es-un-scraper/) | — |
 | 32 | [Tu primer scraper (en una web de prácticas)](curso-de-claude/32-tu-primer-scraper/) | ✅ Python |
 | 33 | [Un navegador que va solo para las webs que se rellenan (Playwright)](curso-de-claude/33-navegador-que-va-solo-playwright/) | ✅ Python + Playwright |
+| 34 | [Guardar lo que sacas de una web y que te avise cuando cambie](curso-de-claude/34-guardar-y-avisar-cuando-cambie/) | ✅ Python |
 
 ### Claude en tu día a día
 
