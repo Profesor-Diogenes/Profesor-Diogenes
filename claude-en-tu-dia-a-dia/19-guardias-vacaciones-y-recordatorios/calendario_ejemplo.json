@@ -1,0 +1,6 @@
+[
+  {"id": "e1", "titulo": "Guardia: Ana",           "desde": "2026-12-14", "hasta": "2026-12-21", "clave": "guardia-2026-12-14", "marca": "equipo-bot"},
+  {"id": "e2", "titulo": "Guardia: Marta",         "desde": "2026-12-21", "hasta": "2026-12-28", "clave": "guardia-2026-12-21", "marca": "equipo-bot"},
+  {"id": "e3", "titulo": "Vacaciones: Luis",       "desde": "2026-11-02", "hasta": "2026-11-07", "clave": "vac-Luis-2026-11-02", "marca": "equipo-bot"},
+  {"id": "e4", "titulo": "Cena de Navidad",        "desde": "2026-12-18", "hasta": "2026-12-19", "clave": null, "marca": null}
+]

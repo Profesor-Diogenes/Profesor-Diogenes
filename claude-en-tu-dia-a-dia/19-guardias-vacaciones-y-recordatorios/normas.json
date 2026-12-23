@@ -1,0 +1,20 @@
+{
+  "nota": "EJEMPLO inventado: cambia nombres, grupos, días y festivos por los de tu equipo",
+  "grupos": {
+    "taller":  ["Ana", "Luis"],
+    "oficina": ["Marta", "Pablo"],
+    "almacen": ["Sara", "Jorge"]
+  },
+  "rueda_guardias": ["Ana", "Luis", "Marta", "Pablo", "Sara", "Jorge"],
+  "guardias_desde": "2026-12-14",
+  "max_fuera_a_la_vez": 2,
+  "dias_por_persona": 22,
+  "festivos": {
+    "todos":   ["2026-12-08", "2026-12-25", "2027-01-01", "2027-01-06"],
+    "almacen": ["2026-12-09"]
+  },
+  "jefes": ["Marta"],
+  "chat_telegram": {
+    "Ana": 0, "Luis": 0, "Marta": 0, "Pablo": 0, "Sara": 0, "Jorge": 0
+  }
+}

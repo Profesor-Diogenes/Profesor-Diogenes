@@ -75,6 +75,7 @@ Aquí tienes, capítulo a capítulo, las frases exactas para pedírselo a Claude
 | 16 | [Tu correo resumido cada mañana y sin repetir lo de ayer](claude-en-tu-dia-a-dia/16-tu-correo-resumido-cada-manana/) | — (plantillas) |
 | 17 | [Los mensajes del contestador en tu móvil al momento](claude-en-tu-dia-a-dia/17-el-contestador-en-tu-movil/) | ✅ Python |
 | 18 | [Un bot que lee tus manuales y te cita la página](claude-en-tu-dia-a-dia/18-bot-que-lee-tus-manuales/) | ✅ Python |
+| 19 | [Guardias, vacaciones y recordatorios del equipo que llegan solos](claude-en-tu-dia-a-dia/19-guardias-vacaciones-y-recordatorios/) | ✅ Python |
 
 Se irán añadiendo capítulos.
 
