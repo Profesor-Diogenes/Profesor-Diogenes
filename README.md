@@ -10,6 +10,7 @@ Aquí tienes, capítulo a capítulo, las frases exactas para pedírselo a Claude
 
 - **Curso de Claude** (los miércoles): desde cero, paso a paso.
 - **Claude en tu día a día** (los viernes): cosas concretas que te ahorran tiempo.
+- **¿Funciona de verdad?** (los sábados): frases de trading que circulan por ahí, convertidas en una regla exacta antes de mirar los datos y medidas con precios públicos, con el código para repetirlo.
 - **[Bots de Solana](bots-solana/)**: un bot de Telegram por función para mirar memecoins de Solana gratis, con los datos medidos al lado.
 
 ## Índice
@@ -108,6 +109,11 @@ Se irán añadiendo capítulos.
 | 20 | [Convierte tu bot en una aplicación dentro de Telegram](bots-solana/20-la-mini-app/) | ✅ Python |
 | 21 | Las plataformas de pago de Solana: qué dan, cuánto cuestan y qué no | — (no lleva código) |
 | 22 | [Quién pagó a quién: sigue el dinero de una billetera hacia atrás](bots-solana/22-quien-pago-a-quien/) | ✅ Python |
+
+### ¿Funciona de verdad?
+
+| Nº | Capítulo | Código |
+|----|----------|--------|
 
 ## Cómo usar el código (para no programadores)
 
