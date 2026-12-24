@@ -1,0 +1,38 @@
+[
+ {
+  "grupo": "@anuncios_ejemplo",
+  "canal": "anuncios_ejemplo",
+  "id": 105,
+  "fecha": "2026-11-10T08:00",
+  "texto": "Buenas tardes, grupo",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@novedades_ejemplo",
+  "canal": "novedades_ejemplo",
+  "id": 205,
+  "fecha": "2026-11-10T09:00",
+  "texto": "vale",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@charla_ejemplo",
+  "canal": "charla_ejemplo",
+  "id": 313,
+  "fecha": "2026-11-10T09:30",
+  "texto": "qué frío hace hoy, no apetece nada salir de casa a trabajar la verdad",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@charla_ejemplo",
+  "canal": "charla_ejemplo",
+  "id": 314,
+  "fecha": "2026-11-10T10:00",
+  "texto": "jajaja sí",
+  "responde_a": null,
+  "fijado": false
+ }
+]

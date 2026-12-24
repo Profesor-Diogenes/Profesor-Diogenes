@@ -1,0 +1,6 @@
+# Tus grupos, uno por línea (quita la almohadilla). Solo se LEEN, nunca se escribe en ellos.
+# Telegram: @nombre o https://t.me/nombre (tienes que estar dentro con tu cuenta lectora).
+# @nombre_de_un_grupo
+# https://t.me/nombre_de_un_canal
+# Discord: discord:ID_DEL_CANAL (solo canales que ya guarda el bot oficial del Curso 30).
+# discord:ID_DEL_CANAL

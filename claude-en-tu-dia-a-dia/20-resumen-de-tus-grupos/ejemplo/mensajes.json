@@ -1,0 +1,182 @@
+[
+ {
+  "grupo": "@anuncios_ejemplo",
+  "canal": "anuncios_ejemplo",
+  "id": 101,
+  "fecha": "2026-11-09T07:10",
+  "texto": "Sale la versión 2.0 del editor de ejemplo: ahora exporta a PDF gratis. https://ejemplo.com/editor-2",
+  "responde_a": null,
+  "fijado": true
+ },
+ {
+  "grupo": "@anuncios_ejemplo",
+  "canal": "anuncios_ejemplo",
+  "id": 102,
+  "fecha": "2026-11-09T09:30",
+  "texto": "Curso gratuito de hojas de cálculo, plazas hasta el viernes. https://ejemplo.com/curso-hojas",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@anuncios_ejemplo",
+  "canal": "anuncios_ejemplo",
+  "id": 103,
+  "fecha": "2026-11-09T12:00",
+  "texto": "Buenos días a todos",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@anuncios_ejemplo",
+  "canal": "anuncios_ejemplo",
+  "id": 104,
+  "fecha": "2026-11-09T18:45",
+  "texto": "La app de notas de ejemplo sube su plan de pago de 3 a 5 euros al mes desde diciembre. https://ejemplo.com/notas-precios",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@novedades_ejemplo",
+  "canal": "novedades_ejemplo",
+  "id": 201,
+  "fecha": "2026-11-09T08:00",
+  "texto": "Curso gratuito de hojas de cálculo, plazas hasta el viernes. https://ejemplo.com/curso-hojas",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@novedades_ejemplo",
+  "canal": "novedades_ejemplo",
+  "id": 202,
+  "fecha": "2026-11-09T10:15",
+  "texto": "jajaja",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@novedades_ejemplo",
+  "canal": "novedades_ejemplo",
+  "id": 203,
+  "fecha": "2026-11-09T11:40",
+  "texto": "Nueva guía para hacer copias de seguridad del móvil, paso a paso. https://ejemplo.com/guia-copias",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@novedades_ejemplo",
+  "canal": "novedades_ejemplo",
+  "id": 204,
+  "fecha": "2026-11-09T13:00",
+  "texto": "ok",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@charla_ejemplo",
+  "canal": "charla_ejemplo",
+  "id": 301,
+  "fecha": "2026-11-09T09:00",
+  "texto": "hola!",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@charla_ejemplo",
+  "canal": "charla_ejemplo",
+  "id": 302,
+  "fecha": "2026-11-09T09:01",
+  "texto": "buenas",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@charla_ejemplo",
+  "canal": "charla_ejemplo",
+  "id": 303,
+  "fecha": "2026-11-09T09:05",
+  "texto": "alguien ha probado lo del editor nuevo? a mí me gusta más el viejo, la verdad",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@charla_ejemplo",
+  "canal": "charla_ejemplo",
+  "id": 304,
+  "fecha": "2026-11-09T09:06",
+  "texto": "sí",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@charla_ejemplo",
+  "canal": "charla_ejemplo",
+  "id": 305,
+  "fecha": "2026-11-09T10:20",
+  "texto": "Ojo: el formulario de la beca de ejemplo cierra mañana a las 14:00. https://ejemplo.com/beca",
+  "responde_a": 303,
+  "fijado": false
+ },
+ {
+  "grupo": "@charla_ejemplo",
+  "canal": "charla_ejemplo",
+  "id": 306,
+  "fecha": "2026-11-09T10:21",
+  "texto": "gracias!!",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@charla_ejemplo",
+  "canal": "charla_ejemplo",
+  "id": 307,
+  "fecha": "2026-11-09T11:00",
+  "texto": "yo sigo con la versión antigua porque no me fío de las actualizaciones",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@charla_ejemplo",
+  "canal": "charla_ejemplo",
+  "id": 308,
+  "fecha": "2026-11-09T11:30",
+  "texto": "jaja",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@charla_ejemplo",
+  "canal": "charla_ejemplo",
+  "id": 309,
+  "fecha": "2026-11-09T12:10",
+  "texto": "👍",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@charla_ejemplo",
+  "canal": "charla_ejemplo",
+  "id": 310,
+  "fecha": "2026-11-09T15:00",
+  "texto": "a mí también me pasa lo del ordenador lento por las tardes, qué rabia",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@charla_ejemplo",
+  "canal": "charla_ejemplo",
+  "id": 311,
+  "fecha": "2026-11-09T16:00",
+  "texto": "venga",
+  "responde_a": null,
+  "fijado": false
+ },
+ {
+  "grupo": "@charla_ejemplo",
+  "canal": "charla_ejemplo",
+  "id": 312,
+  "fecha": "2026-11-09T17:00",
+  "texto": "hasta mañana",
+  "responde_a": null,
+  "fijado": false
+ }
+]
