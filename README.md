@@ -78,6 +78,7 @@ Aquí tienes, capítulo a capítulo, las frases exactas para pedírselo a Claude
 | 18 | [Un bot que lee tus manuales y te cita la página](claude-en-tu-dia-a-dia/18-bot-que-lee-tus-manuales/) | ✅ Python |
 | 19 | [Guardias, vacaciones y recordatorios del equipo que llegan solos](claude-en-tu-dia-a-dia/19-guardias-vacaciones-y-recordatorios/) | ✅ Python |
 | 20 | [El resumen de tus grupos que llega solo y no se inventa nada](claude-en-tu-dia-a-dia/20-resumen-de-tus-grupos/) | ✅ Python |
+| 21 | [Lo que te cuesta la luz y si las placas te pagan lo que toca](claude-en-tu-dia-a-dia/21-la-luz-y-las-placas/) | ✅ Python |
 
 Se irán añadiendo capítulos.
 
