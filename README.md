@@ -53,6 +53,7 @@ Aquí tienes, capítulo a capítulo, las frases exactas para pedírselo a Claude
 | 32 | [Tu primer scraper (en una web de prácticas)](curso-de-claude/32-tu-primer-scraper/) | ✅ Python |
 | 33 | [Un navegador que va solo para las webs que se rellenan (Playwright)](curso-de-claude/33-navegador-que-va-solo-playwright/) | ✅ Python + Playwright |
 | 34 | [Guardar lo que sacas de una web y que te avise cuando cambie](curso-de-claude/34-guardar-y-avisar-cuando-cambie/) | ✅ Python |
+| 35 | [Qué es una API y cómo guardar sus claves sin que te las roben](curso-de-claude/35-que-es-una-api-y-guardar-claves/) | — |
 
 ### Claude en tu día a día
 
